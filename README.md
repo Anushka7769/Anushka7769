@@ -24,6 +24,19 @@ Our five-person team placed **first out of four teams** in the CO5420 Kaggle com
 | [**Nexora**](https://github.com/Anushka7769/Nexora_WaypointDeliverySystem) | Tracks a delivery from the depot to the store across dispatch, loading and driver handoffs. |
 | [**Forensic Medical Database**](https://github.com/Anushka7769/forensic-medical-department-system) | Organises case records, evidence and laboratory reports in a React and MySQL application. |
 
+## 🚀 Upcoming Projects
+
+### 🟢 In Development
+
+- **Smart Electroplating** — Designing a closed-loop system that uses sensor feedback to control jewellery restoration.
+- **WorkshopFlow** — Developing a workshop management app for scheduling jobs and tracking time spent on each repair.
+
+### 🔵 Planned
+
+- **AI Document Assistant** — Answer questions using retrieved passages and cite the source pages.
+- **AI Business Report Agent** — Use AI tools to turn business data into draft reports for human review.
+- **Task Management API** — Build a REST API with Java and Spring Boot so users can securely manage their own tasks.
+
 ## 💻 Tools I use
 
 **Languages** &nbsp; `Python` `JavaScript` `Java` `C` `SQL`  
