@@ -1,32 +1,36 @@
-<h1 align="center">Hi 👋, I'm Anushka W.L.K.</h1>
-<h3 align="center">A passionate Computer Engineering undergraduate and full-stack developer from Sri Lanka</h3>
+![Kushan Anushka · Computer Engineering — mountain skyline and circuit traces](./kushan-banner.png)
 
-- 🔭 I’m currently working on [TourismHub LK](https://github.com/cepdnaclk/e23-co2060-Hotel-Management-System)
-
-- 🌱 I’m currently learning **React, Node.js, Express, MySQL, AI/ML, Database Design and Backend Development**
-
-- 👯 I’m looking to collaborate on [Full-stack web development and AI/ML projects](https://github.com/Anushka7769)
-
-- 🤝 I’m looking for help with [Internship opportunities in software engineering and full-stack development](https://github.com/Anushka7769)
-
-- 👨‍💻 All of my projects are available at [https://github.com/Anushka7769](https://github.com/Anushka7769)
-
-- 💬 Ask me about **React, Node.js, Express, MySQL, Python, JavaScript, HTML, CSS, Git, GitHub, Verilog and Database Design**
-
-- 📫 How to reach me **e2301@eng.pdn.ac.lk**
-
-- ⚡ Fun fact **I love turning ideas into real-world software projects.**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://kaggle.com/wlkanushka" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="wlkanushka" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://github.com/Anushka7769?tab=repositories"><strong>Repositories</strong></a> &nbsp; · &nbsp;
+  <a href="https://www.kaggle.com/wlkanushka"><strong>Kaggle</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:e2301@eng.pdn.ac.lk"><strong>Email me</strong></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> </p>
+I'm **Kushan**, a third-year Computer Engineering undergraduate at the **University of Peradeniya** in Sri Lanka. I like working on problems where the details matter, from recovering a noisy image to keeping a delivery on track as it changes hands.
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=anushka7769&show_icons=true&locale=en&layout=compact" alt="anushka7769" /></p>
+## 🔬 Featured work
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=anushka7769&show_icons=true&locale=en" alt="anushka7769" /></p>
+### [Recovering noisy Fashion-MNIST images](https://github.com/Anushka7769/resunet-image-denoising)
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=anushka7769&" alt="anushka7769" /></p>
+Our five-person team placed **first out of four teams** in the CO5420 Kaggle competition. I experimented with a residual U-Net and submitted the predictions that scored **29.65907 dB PSNR** on the private leaderboard.
+
+[Read the case study →](https://github.com/Anushka7769/resunet-image-denoising)
+
+## 🛠️ Selected projects
+
+| Project | What the software does |
+| --- | --- |
+| [**TripLanka**](https://github.com/Anushka7769/e23-co2060-Hotel-Management-System) | Helps travellers find hotels, book stays and plan daily routes across Sri Lanka. |
+| [**Nexora**](https://github.com/Anushka7769/Nexora_WaypointDeliverySystem) | Tracks a delivery from the depot to the store across dispatch, loading and driver handoffs. |
+| [**Forensic Medical Database**](https://github.com/Anushka7769/forensic-medical-department-system) | Organises case records, evidence and laboratory reports in a React and MySQL application. |
+
+## 💻 Tools I use
+
+**Languages** &nbsp; `Python` `JavaScript` `Java` `C` `SQL`  
+**Web & data** &nbsp; `React` `Node.js` `Express` `MySQL` `PyTorch`
+
+## 🌱 What I'm learning
+
+I'm working through [my AI-enabled software engineering roadmap](https://github.com/Anushka7769/AI-enabled-software-engineering-roadmap), starting with small Python experiments and building towards tested APIs and document retrieval.
+
+I'm open to **software engineering internships** and collaborations in full-stack development or computer vision. [Get in touch](mailto:e2301@eng.pdn.ac.lk).
