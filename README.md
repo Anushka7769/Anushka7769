@@ -37,10 +37,35 @@ Our five-person team placed **first out of four teams** in the CO5420 Kaggle com
 - **AI Business Report Agent** — Use AI tools to turn business data into draft reports for human review.
 - **Task Management API** — Build a REST API with Java and Spring Boot so users can securely manage their own tasks.
 
-## 💻 Tools I use
+## 🛠️ Technical Skills
 
-**Languages** &nbsp; `Python` `JavaScript` `Java` `C` `SQL`  
-**Web & data** &nbsp; `React` `Node.js` `Express` `MySQL` `PyTorch`
+#### Programming Languages
+
+![Python, Java, JavaScript, C](https://skillicons.dev/icons?i=python,java,js,c&theme=dark)
+
+#### Frontend Development
+
+![React, HTML, CSS](https://skillicons.dev/icons?i=react,html,css&theme=dark)
+
+#### Backend & Databases
+
+![Node.js, Express, MySQL](https://skillicons.dev/icons?i=nodejs,express,mysql&theme=dark)
+
+#### AI & Computer Vision
+
+![PyTorch, OpenCV](https://skillicons.dev/icons?i=pytorch,opencv&theme=dark)
+
+#### Tools & Platforms
+
+![Git, GitHub, VS Code, Postman, Linux](https://skillicons.dev/icons?i=git,github,vscode,postman,linux&theme=dark)
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <a href="https://github.com/Anushka7769#js-contribution-activity-description"><img src="https://streak-stats.demolab.com?user=Anushka7769&amp;theme=tokyonight&amp;hide_border=true" alt="Kushan Anushka’s GitHub contributions and streaks" width="520"></a>
+</p>
+
+<p align="center"><small>Streak Stats uses public activity. Counts can differ from <a href="https://github.com/Anushka7769#js-contribution-activity-description">GitHub’s contribution calendar</a>.</small></p>
 
 ## 🌱 What I'm learning
 
